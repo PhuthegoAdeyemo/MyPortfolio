@@ -1,0 +1,118 @@
+/* ==== GENERAL ==== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e9ffe9; /* light green */
+}
+
+/* ==== NAVIGATION BAR ==== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #009933;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+    nav ul li a {
+        text-decoration: none;
+        padding: 10px 18px;
+        background: #c7f9cc;
+        border-radius: 8px;
+        color: #065f46;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        nav ul li a:hover {
+            background: #a3e9ad;
+        }
+
+/* ==== HOME PAGE ==== */
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 40px;
+}
+
+.home-text {
+    max-width: 450px;
+}
+
+.home-pic {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #009933;
+}
+
+/* ==== ABOUT PAGE ==== */
+.about-section {
+    padding: 40px;
+}
+
+.about-container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.profile-pic {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #009933;
+}
+
+.skills-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #065f46;
+}
+
+.skills-list {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* ==== PROJECTS ==== */
+.projects-section {
+    padding: 40px;
+    text-align: center;
+}
+
+.project-box {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    width: 70%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ==== CONTACT ==== */
+.contact-section {
+    padding: 40px;
+    text-align: center;
+}
